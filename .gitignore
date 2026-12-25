@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Network packet captures
+*.pcap
+*.pcapng
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
